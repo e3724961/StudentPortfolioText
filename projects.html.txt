@@ -1,0 +1,74 @@
+projects.html
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Gannon Cansler</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Gannon Cansler</h1>
+      <p>Information Technology &amp; Web Development Portfolio</p>
+    </div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Coursework &amp; Web Projects</h2>
+      <p>
+        Explore a collection of my HTML, CSS, and programming labs. Resize your browser window to see the responsive CSS Grid adjust from one column on mobile to two on tablet and three on desktop.
+      </p>
+
+      <div class="project-grid">
+        <figure class="project-card">
+          <img src="images/responsive-lab.png" alt="Screenshot of a mobile-first responsive webpage layout">
+          <figcaption>
+            <strong>Chapter 4 &amp; 5: CSS Fundamentals</strong>
+            Styled semantic HTML documents with custom color palettes, typography, floats, and box-model spacing.
+            <br>
+            <a href="#" class="project-link">View Lab Summary</a>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="images/css-grid-lab.png" alt="Screenshot of a responsive CSS Grid card gallery">
+          <figcaption>
+            <strong>Responsive Portfolio Grid</strong>
+            Implemented a mobile-first CSS Grid with 768px and 1024px breakpoints, subtle shadows, and keyboard focus outlines.
+            <br>
+            <a href="#" class="project-link">View Lab Summary</a>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="images/programming-project.png" alt="Screenshot of structured programming code">
+          <figcaption>
+            <strong>IT Programming Logic Lab</strong>
+            Created modular scripts using conditionals, loops, and functions to automate data calculations.
+            <br>
+            <a href="#" class="project-link">View Lab Summary</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gannon Cansler. All rights reserved.</p>
+  </footer>
+</body>
+</html>

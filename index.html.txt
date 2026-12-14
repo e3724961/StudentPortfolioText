@@ -1,0 +1,90 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gannon Cansler | Student Technology Portfolio</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Gannon Cansler</h1>
+      <p>Information Technology &amp; Web Development Portfolio</p>
+    </div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Welcome to My Portfolio</h2>
+      <p>
+        Hi, I'm Gannon Cansler. I am an Information Technology student focused on building clean, accessible, and responsive websites using HTML5, CSS3, and foundational programming concepts.
+      </p>
+      <a href="projects.html" class="btn">View My Projects</a>
+    </section>
+
+    <section class="content-box audio-welcome">
+      <h2>Audio Welcome Message</h2>
+      <p>Listen to a quick 30-second introduction about my background and the web projects I enjoy building:</p>
+      <audio controls>
+        <source src="media/intro-message.mp3" type="audio/mpeg">
+        <source src="media/intro-message.ogg" type="audio/ogg">
+        <p>Your browser does not support the audio element.</p>
+      </audio>
+      <p class="transcript">
+        <strong>Transcript:</strong> "Hi, I'm Gannon Cansler. Welcome to my student technology portfolio! I'm studying Information Technology and enjoy building clean, accessible, and responsive websites using HTML, CSS, and programming fundamentals. Feel free to explore my coursework projects or reach out through my contact page."
+      </p>
+    </section>
+
+    <section>
+      <h2>Featured Coursework</h2>
+      <div class="project-grid">
+        <figure class="project-card">
+          <img src="images/responsive-lab.png" alt="Screenshot of a mobile-first responsive webpage layout">
+          <figcaption>
+            <strong>Responsive Web Design</strong>
+            Built mobile-first layouts using semantic HTML5 elements, flexible images, and custom CSS styling.
+            <br>
+            <a href="projects.html" class="project-link">See Details</a>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="images/css-grid-lab.png" alt="Screenshot of a multi-column CSS Grid webpage layout">
+          <figcaption>
+            <strong>CSS Grid &amp; Breakpoints</strong>
+            Created multi-column galleries that adapt smoothly across mobile, tablet, and desktop viewports.
+            <br>
+            <a href="projects.html" class="project-link">See Details</a>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="images/programming-project.png" alt="Screenshot of a programming code editor and output console">
+          <figcaption>
+            <strong>Programming Fundamentals</strong>
+            Developed problem-solving scripts and structured logic applications for IT coursework.
+            <br>
+            <a href="projects.html" class="project-link">See Details</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gannon Cansler. All rights reserved.</p>
+  </footer>
+</body>
+</html>

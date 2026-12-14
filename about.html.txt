@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Gannon Cansler</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Gannon Cansler</h1>
+      <p>Information Technology &amp; Web Development Portfolio</p>
+    </div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content-box">
+      <h2>About Me</h2>
+      <div class="about-layout">
+        <img src="images/profile.jpg" alt="Portrait photo of Gannon Cansler" class="profile-photo">
+        <div>
+          <p>
+            Hello! I'm Gannon Cansler, an Information Technology student passionate about web development, user-centered design, and problem-solving. Through my coursework, I focus on building clean, accessible, and mobile-first websites that work smoothly across all devices.
+          </p>
+          <h3>Core Technical Skills</h3>
+          <ul class="skills-list">
+            <li>HTML5 &amp; Semantic Markup</li>
+            <li>CSS3 &amp; CSS Grid</li>
+            <li>Mobile-First Responsive Design</li>
+            <li>Web Accessibility (WCAG)</li>
+            <li>Programming Fundamentals</li>
+            <li>Git &amp; Version Control</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-box audio-welcome">
+      <h2>Audio Welcome Message</h2>
+      <p>Listen to a quick 30-second introduction about my background and the web projects I enjoy building:</p>
+      <audio controls>
+        <source src="media/intro-message.mp3" type="audio/mpeg">
+        <source src="media/intro-message.ogg" type="audio/ogg">
+        <p>Your browser does not support the audio element.</p>
+      </audio>
+      <p class="transcript">
+        <strong>Transcript:</strong> "Hi, I'm Gannon Cansler. Welcome to my student technology portfolio! I'm studying Information Technology and enjoy building clean, accessible, and responsive websites using HTML, CSS, and programming fundamentals. Feel free to explore my coursework projects or reach out through my contact page."
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gannon Cansler. All rights reserved.</p>
+  </footer>
+</body>
+</html>
